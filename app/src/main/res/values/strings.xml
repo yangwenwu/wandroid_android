@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wandroid</string>
+    <string name="tagline">Android Developer Digest</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_profile">Profile</string>
+    <string name="search_hint">Search articles, Jetpack, Kotlin…</string>
+    <string name="hot_searches">Trending Topics</string>
+    <string name="recent_searches">Recent Searches</string>
+    <string name="clear_history">Clear</string>
+    <string name="pinned_badge">TOP</string>
+    <string name="new_badge">NEW</string>
+    <string name="load_more">Load more</string>
+    <string name="retry">Retry</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Create Account</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="bookmarks_title">Saved Articles</string>
+    <string name="history_title">Reading History</string>
+    <string name="explore_hierarchy">Knowledge Tree</string>
+    <string name="explore_navigation">Site Directory</string>
+    <string name="explore_columns">Tech Columns</string>
+    <string name="share_article">Share article</string>
+    <string name="open_in_browser">Open in browser</string>
+    <string name="cd_search">Search articles</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_refresh">Refresh</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Wandroid",
+  "description": "A modern Jetpack Compose client for the WanAndroid developer community featuring curated articles, open-source projects, knowledge systems, site navigation, WeChat tech columns, search, and account bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
